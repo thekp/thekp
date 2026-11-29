@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Dusknoir
+# Today's random Pokemon is... Igglybuff
 
-![Dusknoir shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/477.png)
+![Igglybuff shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/174.png)
 
 <details>
-<summary>Additional info about Dusknoir</summary>
+<summary>Additional info about Igglybuff</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Dusknoir back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/477.png) |
-| back_default | ![Dusknoir back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/477.png) |
-| front_default | ![Dusknoir front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/477.png) | </details>
+| back_shiny | ![Igglybuff back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/174.png) |
+| back_default | ![Igglybuff back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/174.png) |
+| front_default | ![Igglybuff front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/174.png) | </details>
