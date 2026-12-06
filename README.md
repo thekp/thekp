@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Venomoth
+# Today's random Pokemon is... Skuntank
 
-![Venomoth shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/49.png)
+![Skuntank shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/435.png)
 
 <details>
-<summary>Additional info about Venomoth</summary>
+<summary>Additional info about Skuntank</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Venomoth back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/49.png) |
-| back_default | ![Venomoth back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/49.png) |
-| front_default | ![Venomoth front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/49.png) | </details>
+| back_shiny | ![Skuntank back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/435.png) |
+| back_default | ![Skuntank back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/435.png) |
+| front_default | ![Skuntank front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/435.png) | </details>
