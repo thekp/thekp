@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Skuntank
+# Today's random Pokemon is... Magmortar
 
-![Skuntank shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/435.png)
+![Magmortar shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/467.png)
 
 <details>
-<summary>Additional info about Skuntank</summary>
+<summary>Additional info about Magmortar</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Skuntank back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/435.png) |
-| back_default | ![Skuntank back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/435.png) |
-| front_default | ![Skuntank front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/435.png) | </details>
+| back_shiny | ![Magmortar back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/467.png) |
+| back_default | ![Magmortar back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/467.png) |
+| front_default | ![Magmortar front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/467.png) | </details>
