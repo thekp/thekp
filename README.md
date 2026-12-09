@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Kartana
+# Today's random Pokemon is... Tapu-fini
 
-![Kartana shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/798.png)
+![Tapu-fini shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/788.png)
 
 <details>
-<summary>Additional info about Kartana</summary>
+<summary>Additional info about Tapu-fini</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Kartana back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/798.png) |
-| back_default | ![Kartana back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/798.png) |
-| front_default | ![Kartana front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/798.png) | </details>
+| back_shiny | ![Tapu-fini back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/788.png) |
+| back_default | ![Tapu-fini back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/788.png) |
+| front_default | ![Tapu-fini front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/788.png) | </details>
