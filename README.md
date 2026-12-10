@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Tapu-fini
+# Today's random Pokemon is... Minior-red-meteor
 
-![Tapu-fini shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/788.png)
+![Minior-red-meteor shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/774.png)
 
 <details>
-<summary>Additional info about Tapu-fini</summary>
+<summary>Additional info about Minior-red-meteor</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Tapu-fini back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/788.png) |
-| back_default | ![Tapu-fini back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/788.png) |
-| front_default | ![Tapu-fini front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/788.png) | </details>
+| back_shiny | ![Minior-red-meteor back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/774.png) |
+| back_default | ![Minior-red-meteor back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/774.png) |
+| front_default | ![Minior-red-meteor front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/774.png) | </details>
