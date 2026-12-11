@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Minior-red-meteor
+# Today's random Pokemon is... Aegislash-shield
 
-![Minior-red-meteor shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/774.png)
+![Aegislash-shield shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/681.png)
 
 <details>
-<summary>Additional info about Minior-red-meteor</summary>
+<summary>Additional info about Aegislash-shield</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Minior-red-meteor back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/774.png) |
-| back_default | ![Minior-red-meteor back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/774.png) |
-| front_default | ![Minior-red-meteor front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/774.png) | </details>
+| back_shiny | ![Aegislash-shield back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/681.png) |
+| back_default | ![Aegislash-shield back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/681.png) |
+| front_default | ![Aegislash-shield front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/681.png) | </details>
