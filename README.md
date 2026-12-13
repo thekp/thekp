@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Pidgey
+# Today's random Pokemon is... Lycanroc-midday
 
-![Pidgey shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/16.png)
+![Lycanroc-midday shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/745.png)
 
 <details>
-<summary>Additional info about Pidgey</summary>
+<summary>Additional info about Lycanroc-midday</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Pidgey back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/16.png) |
-| back_default | ![Pidgey back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/16.png) |
-| front_default | ![Pidgey front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png) | </details>
+| back_shiny | ![Lycanroc-midday back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/745.png) |
+| back_default | ![Lycanroc-midday back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/745.png) |
+| front_default | ![Lycanroc-midday front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/745.png) | </details>
