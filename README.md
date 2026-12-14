@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Lycanroc-midday
+# Today's random Pokemon is... Braixen
 
-![Lycanroc-midday shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/745.png)
+![Braixen shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/654.png)
 
 <details>
-<summary>Additional info about Lycanroc-midday</summary>
+<summary>Additional info about Braixen</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Lycanroc-midday back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/745.png) |
-| back_default | ![Lycanroc-midday back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/745.png) |
-| front_default | ![Lycanroc-midday front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/745.png) | </details>
+| back_shiny | ![Braixen back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/654.png) |
+| back_default | ![Braixen back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/654.png) |
+| front_default | ![Braixen front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/654.png) | </details>
