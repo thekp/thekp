@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Corphish
+# Today's random Pokemon is... Nosepass
 
-![Corphish shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/341.png)
+![Nosepass shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/299.png)
 
 <details>
-<summary>Additional info about Corphish</summary>
+<summary>Additional info about Nosepass</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Corphish back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/341.png) |
-| back_default | ![Corphish back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/341.png) |
-| front_default | ![Corphish front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/341.png) | </details>
+| back_shiny | ![Nosepass back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/299.png) |
+| back_default | ![Nosepass back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/299.png) |
+| front_default | ![Nosepass front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/299.png) | </details>
