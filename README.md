@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Blacephalon
+# Today's random Pokemon is... Bastiodon
 
-![Blacephalon shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/806.png)
+![Bastiodon shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/411.png)
 
 <details>
-<summary>Additional info about Blacephalon</summary>
+<summary>Additional info about Bastiodon</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Blacephalon back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/806.png) |
-| back_default | ![Blacephalon back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/806.png) |
-| front_default | ![Blacephalon front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/806.png) | </details>
+| back_shiny | ![Bastiodon back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/411.png) |
+| back_default | ![Bastiodon back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/411.png) |
+| front_default | ![Bastiodon front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/411.png) | </details>
