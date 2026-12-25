@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Bastiodon
+# Today's random Pokemon is... Mightyena
 
-![Bastiodon shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/411.png)
+![Mightyena shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/262.png)
 
 <details>
-<summary>Additional info about Bastiodon</summary>
+<summary>Additional info about Mightyena</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Bastiodon back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/411.png) |
-| back_default | ![Bastiodon back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/411.png) |
-| front_default | ![Bastiodon front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/411.png) | </details>
+| back_shiny | ![Mightyena back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/262.png) |
+| back_default | ![Mightyena back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/262.png) |
+| front_default | ![Mightyena front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/262.png) | </details>
