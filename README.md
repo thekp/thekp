@@ -1,12 +1,12 @@
-# Today's random Pokemon is... Mightyena
+# Today's random Pokemon is... Volcarona
 
-![Mightyena shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/262.png)
+![Volcarona shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/637.png)
 
 <details>
-<summary>Additional info about Mightyena</summary>
+<summary>Additional info about Volcarona</summary>
 
 | srpite type | image |
 |------|------|
-| back_shiny | ![Mightyena back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/262.png) |
-| back_default | ![Mightyena back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/262.png) |
-| front_default | ![Mightyena front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/262.png) | </details>
+| back_shiny | ![Volcarona back_shiny sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/637.png) |
+| back_default | ![Volcarona back_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/637.png) |
+| front_default | ![Volcarona front_default sprite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/637.png) | </details>
